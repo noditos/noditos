@@ -46,10 +46,12 @@ chmod 2775 /opt/noditos
 # SSH public keys for users
 SSH_KEY_AX="ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCgGhfpPS0xDA/R7VirT20or7uqNpOevDkp++Hoi8FN9g8reh8d8WrBOXU+1q+8mmp/apgJz+DBfpgQQ7FfjHH/Nw6CkefcIGQqvwwO450bfIGr4NC1sNvwbS/reQiXgMjUji0AcCrgru5a3gUFNM8QZhb/2HDi4Uwhn53GSYBBMH/PUepoReDITILNJNZUIFOg7C5Ej0A+qVyFN0ZsyxhABc7f2gZvxROt+DpRWVx/1nEiSD2b/a9fY095XddUdUvhT2UH5KaVH91EeY8/kGProJ4ZKHxf9Q+LlY3XQyet73muPV7INIiCrvjbZvdPgqFDiks0XboQWnY5aGImgcrr"
 SSH_KEY_JERO="ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCci0oRBkDLbW+gpOeC78nBfUXSSLeQ4cHOvyM7RkKfzHy0O0YxQAIjgAqW8CcqeXJPBP2Gf5KNxyQmils/ye+ngPg9s3ij8xoxM+i01I27L6y0od1I3lwK//rUST5s2NFzbbfDr6ZtqmmM495U5LHd4O4YPnNQOgKmT+JTR26uGviZJE8OpCvWK6BrBjdVG1ISCbuJ7XBxrmH45MhHNrpeq/WpZE8JOAj1s+e5t7diKomrzvzo5yGPE4geohU+PoydM+R3tWjGsk8CdA5y1saMp3NqDlEmx+5qrv/AgB5NYwztQ67tOnQppQvoo5ZF2yES9lDou2/4ltn9k49z7LstKFl4UfwRtPhKNM9aL0yuPN6oytHXabMAXFtJ7Se/oZo65nHmtRsnC+nmqUSCC+hS9/TqrZ3Yqf/xpcxcn+9MWv25eNj3MQnaT2i3L1aLNtMZQ0qUj0BYYBag97TxD9m/HwKLiZlHi3pVaKBrHtn/XtD57oKvgtY5OpdmNj0MPZpREnt1gnYoCJLaBvzh+4mqaEUZqmn8RZ65f+i1BXp+T+fTu9ETVcHIJaZrkLt02WmV5t5r2BQyKgwR8458U24PBNEwcJZ7HE6Rn+6pDqqhMcjAbO4AKUukwvKZxRjM+HbL2Sia/gVpo1e6+IrLjqYRLdgtL0MEP2WISpg3z/Ocgw== root@MacBook-Air-de-Jero.local"
+SSH_KEY_ZEUS="ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMkxxd7WUMcs0pT3hmwr2B+wK4SjBai5IiYMId1QvknE zeus-ro"
 
-# Set up users ax and jero
+# Set up users ax, jero and zeus
 setup_user "ax" "$SSH_KEY_AX"
 setup_user "jero" "$SSH_KEY_JERO"
+setup_user "zeus" "$SSH_KEY_ZEUS"
 
 # Configure SSH to disable password logins
 configure_ssh
